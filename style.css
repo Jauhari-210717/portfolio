@@ -1,0 +1,351 @@
+/* General Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f7f7f7; /* Light gray background */
+}
+
+a {
+    text-decoration: none;
+    color: #333;
+}
+
+ul {
+    list-style: none;
+}
+
+/* --- Header & Navigation --- */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.desktop-nav a {
+    margin-left: 25px;
+    font-size: 1em;
+    padding: 5px 10px;
+    transition: color 0.3s;
+}
+
+.desktop-nav a:hover, .desktop-nav a.active {
+    color: #FF6B6B; /* Highlight color */
+}
+
+.contact-btn {
+    background-color: #333;
+    color: #fff !important;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.contact-btn:hover {
+    background-color: #FF6B6B;
+}
+
+.menu-toggle {
+    display: none; /* Hide on desktop */
+    font-size: 1.5em;
+    cursor: pointer;
+}
+
+/* --- Hero Section (Introduction) --- */
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    min-height: 80vh;
+    padding: 50px;
+    background-color: #eaeaea; /* Light background similar to the image */
+}
+
+.hero-content {
+    max-width: 50%;
+}
+
+.hero-content h1 {
+    font-size: 4.5em;
+    margin-bottom: 10px;
+    line-height: 1;
+}
+
+.description {
+    font-size: 1.3em;
+    max-width: 80%;
+}
+
+.highlight {
+    color: #FF6B6B; /* Reddish highlight color */
+    font-weight: bold;
+    padding-bottom: 2px;
+    border-bottom: 2px solid #FF6B6B;
+}
+
+.scroll-down {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 50px;
+    font-weight: bold;
+    font-size: 0.9em;
+}
+
+.scroll-down i {
+    font-size: 1.2em;
+    border: 1px solid #333;
+    padding: 5px 8px;
+    border-radius: 5px;
+}
+
+/* Hero Image & Socials */
+.hero-image-container {
+    position: relative;
+    padding: 20px;
+    border: 2px solid #333; /* Dark border around the image area */
+}
+
+.hero-image-container img {
+    display: block;
+    width: 300px; /* Adjust size as needed */
+    height: auto;
+}
+
+.social-links {
+    position: absolute;
+    right: -40px; /* Position the icons outside the image box */
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.social-links a {
+    background-color: #333;
+    color: #fff;
+    padding: 10px;
+    border-radius: 50%;
+    transition: background-color 0.3s;
+}
+
+.social-links a:hover {
+    background-color: #FF6B6B;
+}
+
+/* --- General Section Styles --- */
+.section-padding {
+    padding: 80px 50px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-padding h2 {
+    font-size: 2.5em;
+    margin-bottom: 40px;
+    border-bottom: 3px solid #FF6B6B;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* --- About Section --- */
+.about-content {
+    display: flex;
+    gap: 50px;
+}
+
+.about-text {
+    flex: 2;
+    font-size: 1.1em;
+}
+
+.about-text p {
+    margin-bottom: 15px;
+}
+
+.skills-hobbies {
+    flex: 1;
+}
+
+.skills-hobbies h3 {
+    color: #FF6B6B;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.skills-hobbies ul {
+    margin-bottom: 30px;
+}
+
+.skills-hobbies li {
+    padding: 5px 0;
+}
+
+/* --- Projects Section --- */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.project-card {
+    background-color: #fff;
+    padding: 30px;
+    border-left: 5px solid #FF6B6B;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.project-card h3 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    margin-bottom: 20px;
+}
+
+.view-link {
+    color: #FF6B6B;
+    font-weight: bold;
+}
+
+/* --- Contact Section --- */
+.contact-section {
+    text-align: center;
+    background-color: #333;
+    color: #fff;
+}
+
+.contact-section h2 {
+    color: #fff;
+    border-color: #fff;
+}
+
+.contact-section p {
+    font-size: 1.1em;
+    margin-bottom: 30px;
+}
+
+.contact-details {
+    margin: 30px 0;
+}
+
+.contact-details p {
+    margin: 10px 0;
+    font-size: 1em;
+}
+
+.contact-details a {
+    color: #FF6B6B;
+}
+
+.large-btn {
+    font-size: 1.2em;
+    padding: 12px 25px;
+    background-color: #FF6B6B;
+    border-radius: 5px;
+    color: #fff !important;
+}
+
+.large-btn:hover {
+    background-color: #ff8c8c;
+}
+
+/* --- Footer --- */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #222;
+    color: #aaa;
+    font-size: 0.9em;
+}
+
+/* --- Media Queries for Responsiveness (Mobile) --- */
+@media (max-width: 900px) {
+    .desktop-nav {
+        display: none;
+    }
+    .menu-toggle {
+        display: block;
+    }
+    header {
+        padding: 15px 20px;
+    }
+    .hero-section {
+        flex-direction: column;
+        padding: 50px 20px;
+        min-height: initial;
+        text-align: center;
+    }
+    .hero-content {
+        max-width: 100%;
+        order: 2; /* Move content below image on mobile */
+    }
+    .hero-content h1 {
+        font-size: 3em;
+        margin-top: 30px;
+    }
+    .description {
+        max-width: 100%;
+        font-size: 1.1em;
+    }
+    .hero-image-container {
+        order: 1; /* Move image above content on mobile */
+        border: none;
+        padding: 0;
+    }
+    .hero-image-container img {
+        width: 250px;
+        height: auto;
+        border-radius: 5px; /* Add some styling */
+    }
+    .social-links {
+        position: static;
+        flex-direction: row;
+        margin-top: 10px;
+        gap: 10px;
+        transform: none;
+        justify-content: center;
+        width: 100%;
+    }
+    .social-links a {
+        padding: 8px;
+    }
+    .scroll-down {
+        display: none; /* Hide on small screen for brevity */
+    }
+    .section-padding {
+        padding: 50px 20px;
+    }
+    .about-content {
+        flex-direction: column;
+    }
+    .about-text, .skills-hobbies {
+        margin-bottom: 30px;
+    }
+}
